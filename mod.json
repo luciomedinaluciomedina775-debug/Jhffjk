@@ -1,0 +1,25 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "android": "*"
+  },
+  "version": "v1.0.0",
+  "id": "tuusuario.optimizador",
+  "name": "Optimizador",
+  "developer": "tuusuario",
+  "description": "Mejora el rendimiento quitando particulas y decoracion durante el juego.",
+  "settings": {
+    "disable-particles": {
+      "type": "bool",
+      "name": "Desactivar particulas",
+      "description": "No dibuja los sistemas de particulas (gran ahorro de GPU).",
+      "default": true
+    },
+    "hide-deco": {
+      "type": "bool",
+      "name": "Ocultar decoracion en nivel",
+      "description": "Oculta los objetos de decoracion dentro de PlayLayer (no afecta al editor).",
+      "default": false
+    }
+  }
+}
